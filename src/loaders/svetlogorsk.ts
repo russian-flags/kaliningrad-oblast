@@ -4,7 +4,7 @@ import { createFlagImage } from "../image.js";
 export const src = new URL("../flags/svetlogorsk.svg", import.meta.url).href;
 
 export function createImage(options?: FlagImageOptions): HTMLImageElement {
-  return createFlagImage(src, "Флаг: Флаг муниципального образования «Светлогорский район»", options);
+  return createFlagImage(src, "Флаг: Флаг Светлогорского района, 2013", options);
 }
 
 export default createImage;

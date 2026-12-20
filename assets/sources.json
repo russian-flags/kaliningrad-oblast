@@ -103,18 +103,18 @@
       "city": "Гурьевск",
       "status": "svg",
       "path": "assets/gurevsk/index.svg",
-      "referenceMunicipality": "Флаг · Гурьевск",
-      "note": "",
+      "referenceMunicipality": "Флаг Гурьевского городского округа",
+      "note": "Основное изображение относится к муниципальному образованию. В alternative.svg сохранён прежний вариант из статьи о городе.",
       "reference": {
-        "fileTitle": "Flag_of_the_guryevsk.png",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_guryevsk.png",
+        "fileTitle": "Flag_of_Guryevsky_district.png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Guryevsky_district.png",
         "mediaType": "image/png"
       },
       "source": {
-        "fileTitle": "Flag_of_the_guryevsk.png",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Flag_of_the_guryevsk.png",
-        "originalSha256": "0a6997795d200d4848425b5d3b5d961333067823972d2cc98550e348725cf936",
-        "localSha256": "5bc8116ab930bedeab5a6f475be7be309b5f4e2954ec0466590a3a595f2c3b7a",
+        "fileTitle": "Flag_of_Guryevsky_district.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Flag_of_Guryevsky_district.png",
+        "originalSha256": "dbfe4f731433e0abb37192d61a00c066b5ac00ef80a1a0aed3f192c965fbaf4d",
+        "localSha256": "b3a018d204517fab5d342fdbb704d72d78313a8ddd5a7701f9137f11e3d2af27",
         "transformations": [
           "PNG",
           "Potrace Bézier paths",
@@ -127,7 +127,28 @@
         "https://www.vexillographia.ru/russia/subjects/kalinin.htm"
       ],
       "files": {
-        "index.svg": "5bc8116ab930bedeab5a6f475be7be309b5f4e2954ec0466590a3a595f2c3b7a"
+        "alternative.svg": "5bc8116ab930bedeab5a6f475be7be309b5f4e2954ec0466590a3a595f2c3b7a",
+        "index.svg": "b3a018d204517fab5d342fdbb704d72d78313a8ddd5a7701f9137f11e3d2af27"
+      },
+      "alternative": {
+        "reference": {
+          "fileTitle": "Flag_of_the_guryevsk.png",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_guryevsk.png",
+          "mediaType": "image/png"
+        },
+        "source": {
+          "fileTitle": "Flag_of_the_guryevsk.png",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Flag_of_the_guryevsk.png",
+          "originalSha256": "0a6997795d200d4848425b5d3b5d961333067823972d2cc98550e348725cf936",
+          "localSha256": "5bc8116ab930bedeab5a6f475be7be309b5f4e2954ec0466590a3a595f2c3b7a",
+          "transformations": [
+            "PNG",
+            "Potrace Bézier paths",
+            "SVGO multipass"
+          ]
+        },
+        "path": "assets/gurevsk/alternative.svg",
+        "label": "Флаг · Гурьевск"
       }
     },
     "gusev": {
@@ -165,20 +186,19 @@
       "city": "Зеленоградск",
       "status": "svg",
       "path": "assets/zelenogradsk/index.svg",
-      "referenceMunicipality": "Флаг Зеленоградского городского поселения Зеленоградского района",
-      "note": "",
+      "referenceMunicipality": "Флаг Зеленоградского городского округа",
+      "note": "Основное изображение относится к муниципальному образованию. В alternative.svg сохранён прежний вариант из статьи о городе.",
       "reference": {
-        "fileTitle": "Flag_of_Zelenogradsk_(Kaliningrad_oblast).png",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Zelenogradsk_(Kaliningrad_oblast).png",
+        "fileTitle": "Flag_of_Zelenogradsky_urban_okrug.png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Zelenogradsky_urban_okrug.png",
         "mediaType": "image/png"
       },
       "source": {
-        "fileTitle": "Flag_of_Zelenogradsk_(Kaliningrad_oblast).png",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Flag_of_Zelenogradsk_(Kaliningrad_oblast).png",
-        "originalSha256": "f31033692f3fdfde92cc5d6c998f0b584b3b2dbe5bbdcbc53ca32f2167deffcf",
-        "localSha256": "e937857b71e25beb0147d6d3bfa21561c0c562be3543da0e42a8d6b31721e5f0",
+        "fileTitle": "Flag_of_Zelenogradsky_urban_okrug.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Flag_of_Zelenogradsky_urban_okrug.png",
+        "originalSha256": "01f5729fded726435e9c46cb6d3a7ae05ff9684041c473df5a2aaab9676876b2",
+        "localSha256": "4d40ccbfe15b15a5831f3de24d432cf1933be089a97a517a5956f8bc19947931",
         "transformations": [
-          "ImageGen reference",
           "PNG",
           "Potrace Bézier paths",
           "SVGO multipass"
@@ -191,8 +211,30 @@
         "https://www.vexillographia.ru/russia/subjects/kalinin.htm"
       ],
       "files": {
-        "imagegen.png": "604bb80c6a255a161092829efbaf1de7b642943d5f7962ed0947ad40d65c4e10",
-        "index.svg": "e937857b71e25beb0147d6d3bfa21561c0c562be3543da0e42a8d6b31721e5f0"
+        "alternative.imagegen.png": "604bb80c6a255a161092829efbaf1de7b642943d5f7962ed0947ad40d65c4e10",
+        "alternative.svg": "e937857b71e25beb0147d6d3bfa21561c0c562be3543da0e42a8d6b31721e5f0",
+        "index.svg": "4d40ccbfe15b15a5831f3de24d432cf1933be089a97a517a5956f8bc19947931"
+      },
+      "alternative": {
+        "reference": {
+          "fileTitle": "Flag_of_Zelenogradsk_(Kaliningrad_oblast).png",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Zelenogradsk_(Kaliningrad_oblast).png",
+          "mediaType": "image/png"
+        },
+        "source": {
+          "fileTitle": "Flag_of_Zelenogradsk_(Kaliningrad_oblast).png",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Flag_of_Zelenogradsk_(Kaliningrad_oblast).png",
+          "originalSha256": "f31033692f3fdfde92cc5d6c998f0b584b3b2dbe5bbdcbc53ca32f2167deffcf",
+          "localSha256": "e937857b71e25beb0147d6d3bfa21561c0c562be3543da0e42a8d6b31721e5f0",
+          "transformations": [
+            "ImageGen reference",
+            "PNG",
+            "Potrace Bézier paths",
+            "SVGO multipass"
+          ]
+        },
+        "path": "assets/zelenogradsk/alternative.svg",
+        "label": "Флаг Зеленоградского городского поселения Зеленоградского района"
       }
     },
     "kaliningrad": {
@@ -427,7 +469,7 @@
       "status": "svg",
       "path": "assets/pravdinsk/index.svg",
       "referenceMunicipality": "Флаг Правдинского городского поселения Правдинского муниципального района",
-      "note": "",
+      "note": "Символика прежнего городского поселения. Текущий статус после преобразования муниципального образования не подтверждён.",
       "reference": {
         "fileTitle": "Flag_of_Pravdinsk_(Kaliningrad_oblast).png",
         "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Pravdinsk_(Kaliningrad_oblast).png",
@@ -460,18 +502,18 @@
       "city": "Светлогорск",
       "status": "svg",
       "path": "assets/svetlogorsk/index.svg",
-      "referenceMunicipality": "Флаг муниципального образования «Светлогорский район»",
-      "note": "",
+      "referenceMunicipality": "Флаг Светлогорского района, 2013",
+      "note": "Основное изображение относится к муниципальному образованию. В alternative.svg сохранён прежний вариант из статьи о городе. Решение от 11.02.2013 № 7, ГГР РФ № 8134.",
       "reference": {
-        "fileTitle": "Flag_of_Svetlogorsk_(Kaliningrad_oblast).png",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Svetlogorsk_(Kaliningrad_oblast).png",
+        "fileTitle": "Flag_of_Svetlogorsky_rayon_(Kaliningrad_oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Svetlogorsky_rayon_(Kaliningrad_oblast).png",
         "mediaType": "image/png"
       },
       "source": {
-        "fileTitle": "Flag_of_Svetlogorsk_(Kaliningrad_oblast).png",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Flag_of_Svetlogorsk_(Kaliningrad_oblast).png",
-        "originalSha256": "33ca99564f504a053c55703a434986e8f26efffb4eb0c62a6627583ad94c7280",
-        "localSha256": "3a60490e703d1abbb0807080c8a50e3cd36578047f97e59feec42f962c7651bb",
+        "fileTitle": "Flag_of_Svetlogorsky_rayon_(Kaliningrad_oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Flag_of_Svetlogorsky_rayon_(Kaliningrad_oblast).png",
+        "originalSha256": "139589908e97e9dd5a61430fb1defb1df5e4d6967602dc619e1e7941db8c0d22",
+        "localSha256": "acfd0762132d532d24aee0ba85633b703aa4532f716c9e7fc16a91000a157433",
         "transformations": [
           "ImageGen reference",
           "PNG",
@@ -482,11 +524,35 @@
       "references": [
         "https://ru.wikipedia.org/wiki/Светлогорск_(Калининградская_область)",
         "https://ru.wikipedia.org/wiki/Флаги_Калининградской_области",
-        "https://www.vexillographia.ru/russia/subjects/kalinin.htm"
+        "https://www.vexillographia.ru/russia/subjects/kalinin.htm",
+        "https://www.vexillographia.ru/russia/subjects/towns/svetgors.htm"
       ],
       "files": {
-        "imagegen.png": "91f7822d614563901ea8d8012e89b7b6b732a234ad2447657bae1c5627439493",
-        "index.svg": "3a60490e703d1abbb0807080c8a50e3cd36578047f97e59feec42f962c7651bb"
+        "alternative.imagegen.png": "91f7822d614563901ea8d8012e89b7b6b732a234ad2447657bae1c5627439493",
+        "alternative.svg": "3a60490e703d1abbb0807080c8a50e3cd36578047f97e59feec42f962c7651bb",
+        "imagegen.png": "5e5c42090ea4e7a830d0abe81722f58bd38425b43bb3ae257f6f501c3298acb0",
+        "index.svg": "acfd0762132d532d24aee0ba85633b703aa4532f716c9e7fc16a91000a157433"
+      },
+      "alternative": {
+        "reference": {
+          "fileTitle": "Flag_of_Svetlogorsk_(Kaliningrad_oblast).png",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Svetlogorsk_(Kaliningrad_oblast).png",
+          "mediaType": "image/png"
+        },
+        "source": {
+          "fileTitle": "Flag_of_Svetlogorsk_(Kaliningrad_oblast).png",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Flag_of_Svetlogorsk_(Kaliningrad_oblast).png",
+          "originalSha256": "33ca99564f504a053c55703a434986e8f26efffb4eb0c62a6627583ad94c7280",
+          "localSha256": "3a60490e703d1abbb0807080c8a50e3cd36578047f97e59feec42f962c7651bb",
+          "transformations": [
+            "ImageGen reference",
+            "PNG",
+            "Potrace Bézier paths",
+            "SVGO multipass"
+          ]
+        },
+        "path": "assets/svetlogorsk/alternative.svg",
+        "label": "Флаг муниципального образования «Светлогорский район»"
       }
     },
     "slavsk": {

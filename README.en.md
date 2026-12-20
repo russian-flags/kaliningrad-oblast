@@ -16,6 +16,8 @@ See the source file for municipal attribution and original image links. No flag 
 
 Each flag lives at `assets/<slug>/index.svg`. The [source records](assets/sources.json) include source URLs and processing steps.
 
+Municipal flags are shown for Gurevsk, Zelenogradsk, Svetlogorsk. Earlier designs are preserved in `assets/<slug>/alternative.svg` and are excluded from the package API. Status after municipal reform remains unconfirmed for Pravdinsk.
+
 ## Preview
 
 | City | Flag | slug |

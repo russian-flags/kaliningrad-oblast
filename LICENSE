@@ -1,0 +1,27 @@
+Code license: MIT
+
+Copyright (c) 2026 russian-flags contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of the package code and associated documentation files, to deal in the code
+without restriction, including without limitation the rights to use, copy,
+modify, merge, publish, distribute, sublicense, and/or sell copies of the code,
+and to permit persons to whom the code is furnished to do so, subject to the
+following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the code.
+
+THE CODE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+Flag asset notice:
+
+The bundled SVG files depict municipal flags, including vector reconstructions.
+The following notice applies to the official flag files:
+
+Bundled SVG flag files depict official municipal symbols and are not licensed
+under the MIT code license by this package. No rights in names, emblems,
+trademarks, or official symbols are granted. Their use may be regulated
+separately; users are responsible for checking the rules that apply to them.

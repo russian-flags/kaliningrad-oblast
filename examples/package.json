@@ -1,0 +1,17 @@
+{
+  "name": "kaliningrad-oblast-example",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --open /",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --open /"
+  },
+  "devDependencies": {
+    "vite": "^8.0.16"
+  },
+  "dependencies": {
+    "@russian-flags/kaliningrad-oblast": "file:.."
+  }
+}

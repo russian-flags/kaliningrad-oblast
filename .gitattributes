@@ -1,0 +1,4 @@
+*.svg -text
+*.png binary
+*.gif binary
+*.jpg binary

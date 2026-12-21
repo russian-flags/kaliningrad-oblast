@@ -6,40 +6,40 @@ Native ESM collection of SVG city flags and city metadata for Kaliningrad Oblast
 
 The [city list](https://ru.wikipedia.org/wiki/Города_Калининградской_области) contains 22 cities. The package includes 18 flags. Townships and villages are excluded.
 
-Some entries represent the surrounding municipality. See the [source records](assets/sources.json) for scope and provenance. Reconstructions may differ in detail.
+Some entries represent the surrounding municipality. Reconstructions may differ in detail.
 
 Files live at `assets/<slug>/index.svg`, and the build copies them to `dist/flags/<slug>.svg`.
 
 ## Coverage
 
-See the source file for municipal attribution and original image links. No flag is bundled for Mamonovo, Polessk, Primorsk, Svetly.
-
-Each flag lives at `assets/<slug>/index.svg`. The [source records](assets/sources.json) include source URLs and processing steps.
+The collection omits Mamonovo, Polessk, Primorsk and Svetly.
 
 The collection uses municipal flags for Gurevsk, Zelenogradsk and Svetlogorsk. The status of Pravdinsk's former flag after municipal reform remains unconfirmed.
 
 ## Preview
 
+City names link to the original flag images on Wikimedia Commons.
+
 | City | Flag | slug |
 | --- | --- | --- |
-| Bagrationovsk | <img src="./assets/bagrationovsk/index.svg" width="120" alt="Bagrationovsk"> | `bagrationovsk` |
-| Baltiysk | <img src="./assets/baltiysk/index.svg" width="120" alt="Baltiysk"> | `baltiysk` |
-| Gvardeysk | <img src="./assets/gvardeysk/index.svg" width="120" alt="Gvardeysk"> | `gvardeysk` |
-| Gurevsk | <img src="./assets/gurevsk/index.svg" width="120" alt="Gurevsk"> | `gurevsk` |
-| Gusev | <img src="./assets/gusev/index.svg" width="120" alt="Gusev"> | `gusev` |
-| Zelenogradsk | <img src="./assets/zelenogradsk/index.svg" width="120" alt="Zelenogradsk"> | `zelenogradsk` |
-| Kaliningrad | <img src="./assets/kaliningrad/index.svg" width="120" alt="Kaliningrad"> | `kaliningrad` |
-| Krasnoznamensk | <img src="./assets/krasnoznamensk/index.svg" width="120" alt="Krasnoznamensk"> | `krasnoznamensk` |
-| Ladushkin | <img src="./assets/ladushkin/index.svg" width="120" alt="Ladushkin"> | `ladushkin` |
-| Neman | <img src="./assets/neman/index.svg" width="120" alt="Neman"> | `neman` |
-| Nesterov | <img src="./assets/nesterov/index.svg" width="120" alt="Nesterov"> | `nesterov` |
-| Ozyorsk | <img src="./assets/ozyorsk/index.svg" width="120" alt="Ozyorsk"> | `ozyorsk` |
-| Pionersky | <img src="./assets/pionersky/index.svg" width="120" alt="Pionersky"> | `pionersky` |
-| Pravdinsk | <img src="./assets/pravdinsk/index.svg" width="120" alt="Pravdinsk"> | `pravdinsk` |
-| Svetlogorsk | <img src="./assets/svetlogorsk/index.svg" width="120" alt="Svetlogorsk"> | `svetlogorsk` |
-| Slavsk | <img src="./assets/slavsk/index.svg" width="120" alt="Slavsk"> | `slavsk` |
-| Sovetsk | <img src="./assets/sovetsk/index.svg" width="120" alt="Sovetsk"> | `sovetsk` |
-| Chernyakhovsk | <img src="./assets/chernyakhovsk/index.svg" width="120" alt="Chernyakhovsk"> | `chernyakhovsk` |
+| [Bagrationovsk](https://commons.wikimedia.org/wiki/File:Bagrationovsk_flag.svg) | <img src="./assets/bagrationovsk/index.svg" width="120" alt="Bagrationovsk"> | `bagrationovsk` |
+| [Baltiysk](https://commons.wikimedia.org/wiki/File:Flag_of_Baltiysk.png) | <img src="./assets/baltiysk/index.svg" width="120" alt="Baltiysk"> | `baltiysk` |
+| [Gvardeysk](https://commons.wikimedia.org/wiki/File:Flag_of_Gvardeysky_district.png) | <img src="./assets/gvardeysk/index.svg" width="120" alt="Gvardeysk"> | `gvardeysk` |
+| [Gurevsk](https://commons.wikimedia.org/wiki/File:Flag_of_Guryevsky_district.png) | <img src="./assets/gurevsk/index.svg" width="120" alt="Gurevsk"> | `gurevsk` |
+| [Gusev](https://commons.wikimedia.org/wiki/File:ROS_Gusiew_flag.svg) | <img src="./assets/gusev/index.svg" width="120" alt="Gusev"> | `gusev` |
+| [Zelenogradsk](https://commons.wikimedia.org/wiki/File:Flag_of_Zelenogradsky_urban_okrug.png) | <img src="./assets/zelenogradsk/index.svg" width="120" alt="Zelenogradsk"> | `zelenogradsk` |
+| [Kaliningrad](https://commons.wikimedia.org/wiki/File:Flag_of_Kaliningrad.svg) | <img src="./assets/kaliningrad/index.svg" width="120" alt="Kaliningrad"> | `kaliningrad` |
+| [Krasnoznamensk](https://commons.wikimedia.org/wiki/File:Flag_of_Krasnoznamensk_(Kaliningrad_oblast).png) | <img src="./assets/krasnoznamensk/index.svg" width="120" alt="Krasnoznamensk"> | `krasnoznamensk` |
+| [Ladushkin](https://commons.wikimedia.org/wiki/File:Flag_of_Ladushkin_(Kaliningrad_oblast).png) | <img src="./assets/ladushkin/index.svg" width="120" alt="Ladushkin"> | `ladushkin` |
+| [Neman](https://commons.wikimedia.org/wiki/File:Флаг_Немана.svg) | <img src="./assets/neman/index.svg" width="120" alt="Neman"> | `neman` |
+| [Nesterov](https://commons.wikimedia.org/wiki/File:Nesterov_flag.svg) | <img src="./assets/nesterov/index.svg" width="120" alt="Nesterov"> | `nesterov` |
+| [Ozyorsk](https://commons.wikimedia.org/wiki/File:Flag_of_Ozyorsky_rayon_(Kaliningrad_oblast).png) | <img src="./assets/ozyorsk/index.svg" width="120" alt="Ozyorsk"> | `ozyorsk` |
+| [Pionersky](https://commons.wikimedia.org/wiki/File:Flag_of_Pionersky_(Kaliningrad_oblast).png) | <img src="./assets/pionersky/index.svg" width="120" alt="Pionersky"> | `pionersky` |
+| [Pravdinsk](https://commons.wikimedia.org/wiki/File:Flag_of_Pravdinsk_(Kaliningrad_oblast).png) | <img src="./assets/pravdinsk/index.svg" width="120" alt="Pravdinsk"> | `pravdinsk` |
+| [Svetlogorsk](https://commons.wikimedia.org/wiki/File:Flag_of_Svetlogorsky_rayon_(Kaliningrad_oblast).png) | <img src="./assets/svetlogorsk/index.svg" width="120" alt="Svetlogorsk"> | `svetlogorsk` |
+| [Slavsk](https://commons.wikimedia.org/wiki/File:Flag_of_Slavsky_rayon_(Kaliningrad_oblast).png) | <img src="./assets/slavsk/index.svg" width="120" alt="Slavsk"> | `slavsk` |
+| [Sovetsk](https://commons.wikimedia.org/wiki/File:Flag_of_Sovetsk.png) | <img src="./assets/sovetsk/index.svg" width="120" alt="Sovetsk"> | `sovetsk` |
+| [Chernyakhovsk](https://commons.wikimedia.org/wiki/File:Flag_of_Chernyakhovsk_(2023).svg) | <img src="./assets/chernyakhovsk/index.svg" width="120" alt="Chernyakhovsk"> | `chernyakhovsk` |
 
 ## Features
 

@@ -22,8 +22,7 @@
     "dist",
     "README.md",
     "README.en.md",
-    "LICENSE",
-    "assets/sources.json"
+    "LICENSE"
   ],
   "exports": {
     ".": {

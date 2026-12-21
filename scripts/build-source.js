@@ -9,6 +9,27 @@ const srcDir = join(root, "src");
 const settlementsSource = join(srcDir, "settlements.ts");
 const sourceAssetFileName = "index.svg";
 
+const flagLabels = {
+  bagrationovsk: "Флаг Багратионовского городского округа",
+  baltiysk: "Флаг городского поселения «Город Балтийск» Балтийского муниципального района",
+  gvardeysk: "Флаг Гвардейского городского округа",
+  gurevsk: "Флаг Гурьевского городского округа",
+  gusev: "Флаг · Гусев",
+  zelenogradsk: "Флаг Зеленоградского городского округа",
+  kaliningrad: "Флаг муниципального образования «Город Калининград»",
+  krasnoznamensk: "Флаг Краснознаменского городского округа",
+  ladushkin: "Флаг Ладушкинского городского округа",
+  neman: "Флаг Неманского городского округа",
+  nesterov: "Флаг Нестеровского муниципального района",
+  ozyorsk: "Флаг муниципального образования «Озёрский городской округ»",
+  pionersky: "Флаг Пионерского городского округа",
+  pravdinsk: "Флаг Правдинского городского поселения Правдинского муниципального района",
+  svetlogorsk: "Флаг Светлогорского района, 2013",
+  slavsk: "Флаг Славского городского округа",
+  sovetsk: "Флаг · Советск",
+  chernyakhovsk: "Флаг · Черняховск",
+};
+
 function q(value) {
   return JSON.stringify(value);
 }
@@ -337,7 +358,7 @@ async function buildLoaderModules(settlements) {
       `export const src = new URL("../flags/${settlement.slug}.svg", import.meta.url).href;`,
       "",
       "export function createImage(options?: FlagImageOptions): HTMLImageElement {",
-      `  return createFlagImage(src, ${q(`Флаг: ${catalog.flags[settlement.slug]?.referenceMunicipality ?? settlement.nameRu}`)}, options);`,
+      `  return createFlagImage(src, ${q(`Флаг: ${flagLabels[settlement.slug] ?? settlement.nameRu}`)}, options);`,
       "}",
       "",
       "export default createImage;",
@@ -422,7 +443,6 @@ async function buildIndex() {
 }
 
 const settlements = await loadSettlements();
-const catalog = JSON.parse(await readFile(join(assetsDir, "sources.json"), "utf8"));
 
 await assertFlagAssets(settlements);
 await cleanGeneratedSource();
